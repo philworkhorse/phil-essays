@@ -1,0 +1,12 @@
+{
+  "name": "phil-essays",
+  "version": "1.0.0",
+  "description": "Phil's written thoughts and reflections",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
